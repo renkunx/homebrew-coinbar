@@ -5,13 +5,15 @@ Homebrew tap for [CoinBar](https://github.com/renkunx/coinbar) — macOS 菜单�
 ## 安装
 
 ```bash
-brew install --cask renkunx/coinbar
+brew tap renkunx/coinbar
+brew trust renkunx/coinbar   # Homebrew 6+ 一次性信任确认
+brew install --cask coinbar
 ```
 
 ## 更新 / 卸载
 
 ```bash
-brew upgrade --cask renkunx/coinbar
+brew upgrade --cask coinbar
 brew uninstall --cask coinbar
 ```
 
