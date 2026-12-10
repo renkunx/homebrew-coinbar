@@ -1,6 +1,6 @@
 cask "coinbar" do
-  version "1.5.0"
-  sha256 "6df3677ca3421f085e917723b6886dc5d6c23c02add1143199e6e6cdec365416"
+  version "1.5.1"
+  sha256 "986b2608cfc8d3252fd798d2ec48d309ca945865b69ce39fa21b3251ef57d09f"
 
   url "https://github.com/renkunx/coinbar/releases/download/v#{version}/CoinBar.dmg"
   name "CoinBar"
